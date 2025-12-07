@@ -6,7 +6,7 @@
   --rows: 4;
   --cell-w: calc(var(--board-w)/var(--cols));
   --cell-h: calc(var(--board-h)/var(--rows));
-  --frame-w: 260px; /* panel bên phải */
+  --frame-w: 320px; /* panel bên phải */
   --hint-size: 140px; /* khung gợi ý bên trái */
 }
 
